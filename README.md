@@ -52,4 +52,4 @@
 [详细使用与数据说明](docs/使用与边界.md) · [归档规则](docs/归档工作流.md) · [兼容性与验证记录](docs/发布验收.md) · [MIT 许可证](LICENSE)
 ## 延伸阅读
 
-关于在日常研发中用好 Codex 与配套工作流的梳理，见 [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=oil-codex-title-readme) 的 [《Harness Engineering：在 Agent 优先的世界中用好 Codex》](https://book.oiloil.org/articles/harness-engineering?utm_source=github&utm_medium=referral&utm_campaign=oil-codex-title-readme)。
+关于在日常研发中用好 Codex 与配套工作流的梳理，见 [DJ Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=oil-codex-title-readme) 的 [《Harness Engineering：在 Agent 优先的世界中用好 Codex》](https://book.oiloil.org/articles/harness-engineering?utm_source=github&utm_medium=referral&utm_campaign=oil-codex-title-readme)。
